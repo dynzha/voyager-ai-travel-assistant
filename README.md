@@ -2,7 +2,7 @@
 
 A travel chatbot that combines **classic NLP** (spaCy entity extraction and VADER sentiment analysis) with **Google Gemini** to give structured, personalised travel recommendations.
 
-Built as a university project at Universiti Teknologi MARA (UiTM).
+Built as a **group project** at Universiti Teknologi MARA (UiTM).
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dynzha/voyager-ai-travel-assistant/blob/main/Voyager.ipynb)
 
@@ -50,7 +50,7 @@ Extracted entities:
 → RM2,000.00 per person → **Mid-Range Traveller** → Gemini recommendation.
 
 ## App design
-Alongside the chatbot, I designed a full Voyager mobile app prototype in **Figma** (about 60 screens): onboarding, sign-in, home, booking, wishlist, search, a budget planner, a weather widget and settings. The chatbot screen uses the same 7-section answer format that the notebook asks Gemini to produce.
+Alongside the chatbot, the project includes a full Voyager mobile app prototype designed in **Figma** (about 60 screens): onboarding, sign-in, home, booking, wishlist, search, a budget planner, a weather widget and settings. The chatbot screen uses the same 7-section answer format that the notebook asks Gemini to produce.
 
 ## Tech stack
 Python · spaCy (`en_core_web_sm`) · VADER Sentiment · Google Gemini API (`google-genai`) · Google Colab
@@ -68,3 +68,6 @@ Python · spaCy (`en_core_web_sm`) · VADER Sentiment · Google Gemini API (`goo
 - Destination detection works best for well-known places and the destinations in the fallback list.
 - Memory lasts only for the current session.
 - Recommendations come from Gemini and should be checked before booking.
+
+## Team
+Developed as a group project by students at UiTM.
