@@ -6,6 +6,9 @@ Built as a university project at Universiti Teknologi MARA (UiTM).
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dynzha/voyager-ai-travel-assistant/blob/main/Voyager.ipynb)
 
+![Voyager app screens designed in Figma](images/voyager-app-screens.png)
+*Mobile app UI designed in Figma: home, the Voyager AI chatbot, destination details and the trip budget planner.*
+
 ---
 
 ## How it works
@@ -45,6 +48,9 @@ Extracted entities:
 {'Destination': ['Japan'], 'Date': ['December'], 'Budget': ['RM6000'], 'Travellers': ['3']}
 ```
 → RM2,000.00 per person → **Mid-Range Traveller** → Gemini recommendation.
+
+## App design
+Alongside the chatbot, I designed a full Voyager mobile app prototype in **Figma** (about 60 screens): onboarding, sign-in, home, booking, wishlist, search, a budget planner, a weather widget and settings. The chatbot screen uses the same 7-section answer format that the notebook asks Gemini to produce.
 
 ## Tech stack
 Python · spaCy (`en_core_web_sm`) · VADER Sentiment · Google Gemini API (`google-genai`) · Google Colab
