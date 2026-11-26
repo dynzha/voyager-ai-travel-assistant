@@ -2,7 +2,7 @@
 
 A travel chatbot that combines **classic NLP** (spaCy entity extraction and VADER sentiment analysis) with **Google Gemini** to give structured, personalised travel recommendations.
 
-Built as a **group project** at Universiti Teknologi MARA (UiTM), where I was the sole developer and designer.
+Built as a **group project** at Universiti Teknologi MARA (UiTM).
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dynzha/voyager-ai-travel-assistant/blob/main/Voyager.ipynb)
 
@@ -70,4 +70,6 @@ Python · spaCy (`en_core_web_sm`) · VADER Sentiment · Google Gemini API (`goo
 - Recommendations come from Gemini and should be checked before booking.
 
 ## Team
-Group project. I (Masdiana Mahasim) built the chatbot notebook and designed the Figma app prototype. My teammates prepared the written report.
+Group project.
+
+**My part (Masdiana Mahasim):** the chatbot notebook (NLP, Gemini integration and chat logic) and the Figma app prototype. My teammates handled the documentation and report.
